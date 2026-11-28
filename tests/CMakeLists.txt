@@ -1,0 +1,11 @@
+add_executable(test_cpu_matmul cpu/test_matmul_cpu.cpp)
+target_link_libraries(test_cpu_matmul PRIVATE mge_cpu)
+add_test(NAME cpu_matmul COMMAND test_cpu_matmul)
+
+add_executable(test_cpu_activations cpu/test_activations_cpu.cpp)
+target_link_libraries(test_cpu_activations PRIVATE mge_cpu)
+add_test(NAME cpu_activations COMMAND test_cpu_activations)
+
+add_executable(test_model_io_roundtrip cpu/test_model_io_roundtrip.cpp)
+target_link_libraries(test_model_io_roundtrip PRIVATE mge_cpu)
+add_test(NAME model_io_roundtrip COMMAND test_model_io_roundtrip)

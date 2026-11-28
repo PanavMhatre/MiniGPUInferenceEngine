@@ -1,0 +1,9 @@
+build/
+build_modal/
+.venv/
+data/mnist/
+modal_results.zip
+__pycache__/
+*.pyc
+.DS_Store
+.gstack/
