@@ -1,0 +1,5 @@
+num_streams,num_requests,request_batch,wall_ms,throughput_samples_per_sec
+1,64,8,19.9857,25618.3
+2,64,8,10.7882,47459
+4,64,8,6.20926,82457.5
+8,64,8,3.98327,128538
